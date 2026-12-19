@@ -41,7 +41,7 @@ npm install
 Create a `.env` file:
 
 ```env
-MONGO_URI=mongodb://127.0.0.1:27017/clinic_db
+MONGO_URL=mongodb://127.0.0.1:27017/clinic_db
 ```
 
 Then run:
